@@ -1,0 +1,142 @@
+.layout-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  color: #222;
+  background-color: #fafafa;
+}
+
+.layout-header {
+  background-color: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+.layout-header-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.layout-logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+  text-decoration: none;
+}
+
+.layout-nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.layout-nav-link {
+  text-decoration: none;
+  background-color: #fff;
+  color: #4b5563;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.layout-nav-link:hover {
+  background-color: #f3f4f6;
+}
+
+.layout-user-badge {
+  background-color: #eff6ff;
+  color: #2563eb;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.layout-write-btn {
+  background-color: #111827;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.15s;
+}
+
+.layout-write-btn:hover {
+  background-color: #374151;
+}
+
+.layout-logout-btn {
+  background-color: #fff;
+  color: #4b5563;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.layout-logout-btn:hover {
+  background-color: #f3f4f6;
+}
+
+.layout-join-btn {
+  border: 1px solid #d1dbd2;
+  color: #374151;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.15s;
+}
+
+.layout-join-btn:hover {
+  background-color: #f3f4f6;
+}
+
+.layout-main {
+  flex: 1;
+  width: 100%;
+  max-width: 960px;
+  margin: 28px auto;
+  padding: 28px;
+  background-color: #fff;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  box-sizing: border-box;
+}
+
+.layout-footer {
+  color: #9ca3af;
+  font-size: 13px;
+  background-color: #fff;
+  border-top: 1px solid #e5e7eb;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 -1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.layout-footer p {
+  margin: 0;
+}

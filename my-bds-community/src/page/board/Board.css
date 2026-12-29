@@ -1,0 +1,308 @@
+.board-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.board-page-title {
+  margin: 0;
+  font-size: 22px;
+  color: #111827;
+}
+
+.board-total-count {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.board-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.board-table thead tr {
+  border-top: 2px solid #111827;
+  border-bottom: 1px solid #d1d5db;
+  background-color: #f9fafb;
+}
+
+.board-table th {
+  padding: 12px 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.board-table tbody tr {
+  border-bottom: 1px solid #f3f4f6;
+  transition: background-color 0.12s;
+}
+
+.board-table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.board-table td {
+  padding: 13px 8px;
+  font-size: 14px;
+}
+
+.board-table td.col-title {
+  text-align: left;
+}
+
+.board-table td.col-date {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.board-title-link {
+  text-decoration: none;
+  color: #111827;
+  font-weight: 500;
+}
+
+.board-title-link:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.board-empty-cell {
+  padding: 48px 0;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.board-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 28px;
+}
+
+.board-page-btn {
+  padding: 6px 12px;
+  border: 1px solid #d1d5db;
+  background-color: #fff;
+  color: #374151;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.15s;
+}
+
+.board-page-btn:hover {
+  background-color: #f3f4f6;
+}
+
+.board-page-btn:active {
+  background-color: #111827;
+  color: #fff;
+  border-color: #111827;
+  font-weight: 600;
+}
+
+.btn-primary {
+  text-decoration: none;
+  background-color: #111827;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.15s;
+}
+
+.btn-primary:hover {
+  background-color: #374151;
+}
+
+/* BoardDatail.tsx */
+.detail-header {
+  border-top: 2px solid #111827;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 18px 4px;
+}
+
+.detail-title {
+  margin: 0 0 12px 0;
+  font-size: 22px;
+  color: #111827;
+}
+
+.detail-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.detail-content {
+  padding: 28px 4px;
+  min-height: 220px;
+  white-space: pre-wrap;
+  line-height: 1.7;
+  font-size: 15px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.detail-file-box {
+  margin-top: 16px;
+  padding: 14px 16px;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+.detail-file-title {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.detail-file-list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.detail-file-item {
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.detail-file-link {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.detail-file-link:hover {
+  text-decoration: underline;
+}
+
+.detail-file-size {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.detail-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.btn-secondary,
+.btn-edit,
+.btn-delete {
+  display: inline-block;
+  text-decoration: none;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.btn-secondary {
+  background-color: #adb5bd;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #4b5563;
+}
+
+.btn-edit {
+  background-color: #228be6;
+  color: white;
+}
+
+.btn-edit:hover {
+  background-color: #1d4ed8;
+}
+
+.btn-delete {
+  background-color: #fa5252;
+  color: white;
+}
+
+.btn-delete:hover {
+  background-color: #b91c1c;
+}
+
+/*BoardForm.tsx*/
+
+.board-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.board-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.board-form-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.board-form-input {
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 1px solid #d1d5db;
+}
+
+.board-form-textarea {
+  padding: 12px;
+  font-size: 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  resize: vertical;
+  line-height: 1.6;
+  font-family: inherit;
+}
+
+.board-form-input:hover,
+.board-form-textarea:hover {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.form-file-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.form-file-delete-btn {
+  padding: 2px 8px;
+  font-size: 12px;
+  color: #dc2626;
+  background-color: #fff;
+  border: 1px solid #fca5a5;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.form-file-delete-btn:hover {
+  background-color: #fef2f2;
+}
