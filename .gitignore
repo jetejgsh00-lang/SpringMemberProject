@@ -62,3 +62,6 @@ build/
 /src/main/resources/application.properties
 .env.*
 !.env.example
+
+# Ignore the nested local clone
+/SpringMemberProject/
